@@ -126,34 +126,34 @@ div.ellipsis {
 <span class="progress">
 <span style="
   background-color: #A97BFF; 
-  width: 43.221%;
+  width: 43.170%;
 " class="progress-item"></span><span style="
   background-color: #ec915c; 
-  width: 22.100%;
+  width: 22.192%;
 " class="progress-item"></span><span style="
   background-color: #3572A5; 
-  width: 12.605%;
+  width: 12.590%;
 " class="progress-item"></span><span style="
   background-color: #b07219; 
-  width: 9.804%;
+  width: 9.792%;
 " class="progress-item"></span><span style="
   background-color: #f1e05a; 
-  width: 3.612%;
+  width: 3.608%;
 " class="progress-item"></span><span style="
   background-color: #e16737; 
-  width: 2.229%;
+  width: 2.226%;
 " class="progress-item"></span><span style="
   background-color: #239dad; 
-  width: 1.375%;
+  width: 1.373%;
 " class="progress-item"></span><span style="
   background-color: #e34c26; 
-  width: 1.313%;
+  width: 1.311%;
 " class="progress-item"></span><span style="
   background-color: #89e051; 
-  width: 0.980%;
+  width: 0.979%;
 " class="progress-item"></span><span style="
   background-color: #fedf5b; 
-  width: 0.746%;
+  width: 0.745%;
 " class="progress-item"></span><span style="
   background-color: #5686a5; 
   width: 0.564%;
@@ -222,7 +222,7 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">Kotlin</span>
-  <span class="percent">43.22%</span>
+  <span class="percent">43.17%</span>
 </li>
 <li>
   <svg 
@@ -238,7 +238,7 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">Zig</span>
-  <span class="percent">22.10%</span>
+  <span class="percent">22.19%</span>
 </li>
 <li>
   <svg 
@@ -254,7 +254,7 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">Python</span>
-  <span class="percent">12.60%</span>
+  <span class="percent">12.59%</span>
 </li>
 <li>
   <svg 
@@ -270,7 +270,7 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">Java</span>
-  <span class="percent">9.80%</span>
+  <span class="percent">9.79%</span>
 </li>
 <li>
   <svg 
@@ -366,7 +366,7 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">Cython</span>
-  <span class="percent">0.75%</span>
+  <span class="percent">0.74%</span>
 </li>
 <li>
   <svg 
