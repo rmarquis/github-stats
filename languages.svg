@@ -126,49 +126,49 @@ div.ellipsis {
 <span class="progress">
 <span style="
   background-color: #A97BFF; 
-  width: 43.170%;
+  width: 43.203%;
 " class="progress-item"></span><span style="
   background-color: #ec915c; 
-  width: 22.192%;
+  width: 22.180%;
 " class="progress-item"></span><span style="
   background-color: #3572A5; 
-  width: 12.590%;
+  width: 12.583%;
 " class="progress-item"></span><span style="
   background-color: #b07219; 
-  width: 9.792%;
+  width: 9.786%;
 " class="progress-item"></span><span style="
   background-color: #f1e05a; 
-  width: 3.608%;
+  width: 3.606%;
 " class="progress-item"></span><span style="
   background-color: #e16737; 
-  width: 2.226%;
+  width: 2.225%;
 " class="progress-item"></span><span style="
   background-color: #239dad; 
-  width: 1.373%;
+  width: 1.372%;
 " class="progress-item"></span><span style="
   background-color: #e34c26; 
-  width: 1.311%;
+  width: 1.310%;
 " class="progress-item"></span><span style="
   background-color: #89e051; 
-  width: 0.979%;
+  width: 0.978%;
 " class="progress-item"></span><span style="
   background-color: #fedf5b; 
-  width: 0.745%;
+  width: 0.744%;
 " class="progress-item"></span><span style="
   background-color: #5686a5; 
-  width: 0.564%;
+  width: 0.563%;
 " class="progress-item"></span><span style="
   background-color: #dea584; 
   width: 0.316%;
 " class="progress-item"></span><span style="
   background-color: #663399; 
-  width: 0.261%;
+  width: 0.260%;
 " class="progress-item"></span><span style="
   background-color: #555555; 
   width: 0.218%;
 " class="progress-item"></span><span style="
   background-color: #C1F12E; 
-  width: 0.153%;
+  width: 0.152%;
 " class="progress-item"></span><span style="
   background-color: #F05138; 
   width: 0.148%;
@@ -222,7 +222,7 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">Kotlin</span>
-  <span class="percent">43.17%</span>
+  <span class="percent">43.20%</span>
 </li>
 <li>
   <svg 
@@ -238,7 +238,7 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">Zig</span>
-  <span class="percent">22.19%</span>
+  <span class="percent">22.18%</span>
 </li>
 <li>
   <svg 
@@ -254,7 +254,7 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">Python</span>
-  <span class="percent">12.59%</span>
+  <span class="percent">12.58%</span>
 </li>
 <li>
   <svg 
