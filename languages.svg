@@ -126,31 +126,31 @@ div.ellipsis {
 <span class="progress">
 <span style="
   background-color: #A97BFF; 
-  width: 37.912%;
+  width: 37.882%;
 " class="progress-item"></span><span style="
   background-color: #ec915c; 
-  width: 30.438%;
+  width: 30.494%;
 " class="progress-item"></span><span style="
   background-color: #3572A5; 
-  width: 11.240%;
+  width: 11.231%;
 " class="progress-item"></span><span style="
   background-color: #b07219; 
-  width: 8.586%;
+  width: 8.579%;
 " class="progress-item"></span><span style="
   background-color: #f1e05a; 
-  width: 3.684%;
+  width: 3.681%;
 " class="progress-item"></span><span style="
   background-color: #e16737; 
-  width: 1.952%;
+  width: 1.951%;
 " class="progress-item"></span><span style="
   background-color: #239dad; 
-  width: 1.347%;
+  width: 1.346%;
 " class="progress-item"></span><span style="
   background-color: #e34c26; 
-  width: 1.223%;
+  width: 1.222%;
 " class="progress-item"></span><span style="
   background-color: #89e051; 
-  width: 0.887%;
+  width: 0.886%;
 " class="progress-item"></span><span style="
   background-color: #fedf5b; 
   width: 0.653%;
@@ -222,7 +222,7 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">Kotlin</span>
-  <span class="percent">37.91%</span>
+  <span class="percent">37.88%</span>
 </li>
 <li>
   <svg 
@@ -238,7 +238,7 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">Zig</span>
-  <span class="percent">30.44%</span>
+  <span class="percent">30.49%</span>
 </li>
 <li>
   <svg 
@@ -254,7 +254,7 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">Python</span>
-  <span class="percent">11.24%</span>
+  <span class="percent">11.23%</span>
 </li>
 <li>
   <svg 
@@ -270,7 +270,7 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">Java</span>
-  <span class="percent">8.59%</span>
+  <span class="percent">8.58%</span>
 </li>
 <li>
   <svg 
